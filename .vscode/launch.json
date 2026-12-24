@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Homexa (Demo Profile)",
+            "request": "launch",
+            "mainClass": "com.homexa.HomexaApplication",
+            "projectName": "homexa",
+            "args": "--spring.profiles.active=demo"
+        },
+        {
+            "type": "java",
+            "name": "Run Homexa (Cloud Neon PostgreSQL)",
+            "request": "launch",
+            "mainClass": "com.homexa.HomexaApplication",
+            "projectName": "homexa",
+            "args": "--spring.profiles.active=cloud"
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+target/
+data/
+node_modules/
+frontend/generated/
+src/main/frontend/generated/
+src/main/bundles/
+*.log
+.env
+.idea/
+*.iml
+.classpath
+.project
+.settings/
